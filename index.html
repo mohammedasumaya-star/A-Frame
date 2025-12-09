@@ -1,38 +1,20 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <title>A-FRAME Beach Table Scene - Final Colors</title>
+    <title>A-FRAME Computer Graphics Assignment</title>
     <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
   </head>
   <body>
-    <a-scene>
+
+    <a-scene background="color: #FFFFFF">
 
       <a-entity camera position="0 1.6 3" wasd-controls="enabled: true"></a-entity>
 
-      <a-light type="directional" color="#FFF" intensity="0.8" position="-1 4 4"></a-light>
-      <a-light type="ambient" color="#BBB" intensity="0.6"></a-light>
+      <a-light type="directional" color="#FFF" intensity="0.6" position="-1 2 4"></a-light>
+      <a-light type="ambient" color="#BBB" intensity="0.5"></a-light>
 
-      <a-sky color="#87CEEB"></a-sky>
-      <a-entity position="-5 8 -10">
-        <a-light type="point" color="#FFD27F" intensity="1.0" distance="40"></a-light>
-        <a-sphere position="0 0 0" radius="1.0" color="#FFD27F" emissive="#FFD27F"></a-sphere>
-      </a-entity>
-
-      <a-plane position="0 0 0" rotation="-90 0 0" width="40" height="40" color="#F4D27A"></a-plane>
-
-      <a-plane position="0 0 -12" rotation="-90 0 0" width="80" height="40" color="#4CC3D9" opacity="0.95"></a-plane>
-
-      <a-entity position="3 0 -4">
-        <a-cylinder position="0 1 0" radius="0.12" height="2.2" color="#8B5A2B"></a-cylinder>
-        <a-cylinder position="0 0.2 0" radius="0.18" height="0.2" color="#8B5A2B"></a-cylinder>
-        <a-cone position="0 2.2 0" radius-bottom="0.02" radius-top="0.7" height="0.02" color="#8B5A2B"></a-cone>
-        <a-cone position="0.3 2.1 0" rotation="0 0 60" radius-bottom="0.02" radius-top="1.2" height="0.5" color="#2E8B57"></a-cone>
-        <a-cone position="-0.3 2.1 0" rotation="0 0 -60" radius-bottom="0.02" radius-top="1.2" height="0.5" color="#2E8B57"></a-cone>
-        <a-cone position="0 2.1 0.3" rotation="60 0 0" radius-bottom="0.02" radius-top="1.2" height="0.5" color="#2E8B57"></a-cone>
-        <a-cone position="0 2.1 -0.3" rotation="-60 0 0" radius-bottom="0.02" radius-top="1.2" height="0.5" color="#2E8B57"></a-cone>
-      </a-entity>
-
-      ---
+      <!-- Restored small white ground plane -->
+      <a-plane position="0 0 0" rotation="-90 0 0" width="10" height="10" color= "c0c0c0"></a-plane>
       
       <a-entity id="table">
         <a-box position="0 1.0 0" width="1.5" height="0.05" depth="0.8" color="#A0522D"></a-box>
@@ -43,26 +25,26 @@
       </a-entity>
 
       <a-entity position="-1.0 0 0" rotation="0 90 0">
-        <a-box position="0 0.4 0" width="0.4" height="0.05" depth="0.4" color="#556B2F"></a-box>
-        <a-box position="0 0.8 -0.18" width="0.4" height="0.8" depth="0.02" color="#556B2F"></a-box>
-        <a-box position="-0.18 0.2 0.18" width="0.03" height="0.4" depth="0.03" color="#556B2F"></a-box>
-        <a-box position="0.18 0.2 0.18" width="0.03" height="0.4" depth="0.03" color="#556B2F"></a-box>
-        <a-box position="-0.18 0.2 -0.18" width="0.03" height="0.4" depth="0.03" color="#556B2F"></a-box>
-        <a-box position="0.18 0.2 -0.18" width="0.03" height="0.4" depth="0.03" color="#556B2F"></a-box>
+        <a-box position="0 0.4 0" width="0.4" height="0.05" depth="0.4" color="#A0522D"></a-box>
+        <a-box position="0 0.8 -0.18" width="0.4" height="0.8" depth="0.02" color="#A0522D"></a-box>
+        <a-box position="-0.18 0.2 0.18" width="0.03" height="0.4" depth="0.03" color="#A0522D"></a-box>
+        <a-box position="0.18 0.2 0.18" width="0.03" height="0.4" depth="0.03" color="#A0522D"></a-box>
+        <a-box position="-0.18 0.2 -0.18" width="0.03" height="0.4" depth="0.03" color="#A0522D"></a-box>
+        <a-box position="0.18 0.2 -0.18" width="0.03" height="0.4" depth="0.03" color="#A0522D"></a-box>
       </a-entity>
 
       <a-entity position="1.0 0 0" rotation="0 -90 0">
-        <a-box position="0 0.4 0" width="0.4" height="0.05" depth="0.4" color="#556B2F"></a-box>
-        <a-box position="0 0.8 -0.18" width="0.4" height="0.8" depth="0.02" color="#556B2F"></a-box>
-        <a-box position="-0.18 0.2 0.18" width="0.03" height="0.4" depth="0.03" color="#556B2F"></a-box>
-        <a-box position="0.18 0.2 0.18" width="0.03" height="0.4" depth="0.03" color="#556B2F"></a-box>
-        <a-box position="-0.18 0.2 -0.18" width="0.03" height="0.4" depth="0.03" color="#556B2F"></a-box>
-        <a-box position="0.18 0.2 -0.18" width="0.03" height="0.4" depth="0.03" color="#556B2F"></a-box>
+        <a-box position="0 0.4 0" width="0.4" height="0.05" depth="0.4" color="#A0522D"></a-box>
+        <a-box position="0 0.8 -0.18" width="0.4" height="0.8" depth="0.02" color="#A0522D"></a-box>
+        <a-box position="-0.18 0.2 0.18" width="0.03" height="0.4" depth="0.03" color="#A0522D"></a-box>
+        <a-box position="0.18 0.2 0.18" width="0.03" height="0.4" depth="0.03" color="#A0522D"></a-box>
+        <a-box position="-0.18 0.2 -0.18" width="0.03" height="0.4" depth="0.03" color="#A0522D"></a-box>
+        <a-box position="0.18 0.2 -0.18" width="0.03" height="0.4" depth="0.03" color="#A0522D"></a-box>
       </a-entity>
       
       ---
 
-      <a-entity position="-0.3 0 0.25"> 
+      <a-entity position="-0.12 0 0"> 
         <a-cylinder position="0 1.15 0" radius="0.15" height="0.25" color="#228B22" material="metalness: 0.8"></a-cylinder>
         
         <a-cylinder position="0 1.28 0" radius="0.15" height="0.01" color="#CCCCCC" material="metalness: 0.9"></a-cylinder>
@@ -72,7 +54,7 @@
         </a-entity>
       </a-entity>
 
-      <a-entity position="0.3 0 -0.25">
+      <a-entity position="0.12 0 0">
         <a-cylinder position="0 1.125 0" radius="0.1" height="0.2" color="#FFD700" material="metalness: 0.9"></a-cylinder>
         
         <a-cylinder position="0 1.23 0" radius="0.1" height="0.01" color="#CCCCCC" material="metalness: 0.9"></a-cylinder>
